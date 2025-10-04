@@ -1,0 +1,67 @@
+[
+  {
+    "ingredient": "peanuts",
+    "type": "allergy",
+    "severity": "high",
+    "message": "High-severity allergy alert: Contains peanuts."
+  },
+  {
+    "ingredient": "shellfish",
+    "type": "allergy",
+    "severity": "high",
+    "message": "High-severity allergy alert: Contains shellfish."
+  },
+  {
+    "ingredient": "dairy",
+    "type": "allergy",
+    "severity": "medium",
+    "message": "Medium-severity allergy alert: Contains dairy."
+  },
+  {
+    "ingredient": "gluten",
+    "type": "condition",
+    "severity": "high",
+    "condition": "celiac_disease",
+    "message": "Contains gluten, which should be avoided with celiac disease."
+  },
+  {
+    "ingredient": "sugar",
+    "type": "condition",
+    "severity": "medium",
+    "condition": "diabetes",
+    "message": "High sugar content. Diabetics should be cautious."
+  },
+  {
+    "ingredient": "grapefruit",
+    "type": "med_conflict",
+    "severity": "high",
+    "medication": "statins",
+    "message": "High-severity medication conflict: Grapefruit can interfere with statins."
+  },
+  {
+    "ingredient": "tyramine",
+    "type": "med_conflict",
+    "severity": "high",
+    "medication": "MAOIs",
+    "message": "High-severity medication conflict: Tyramine-rich foods (like aged cheese, cured meats) can cause dangerous blood pressure spikes with MAOIs."
+  },
+  {
+    "ingredient": "sodium",
+    "type": "condition",
+    "severity": "low",
+    "condition": "hypertension",
+    "message": "High in sodium. Monitor intake if you have hypertension."
+  },
+  {
+    "ingredient": "soy",
+    "type": "allergy",
+    "severity": "medium",
+    "message": "Medium-severity allergy alert: Contains soy."
+  },
+  {
+    "ingredient": "eggs",
+    "type": "allergy",
+    "severity": "high",
+    "message": "High-severity allergy alert: Contains eggs."
+  }
+]
